@@ -1,0 +1,121 @@
+PS D:    hub_space\Gt_and_github\Three>
+PS D:\Github_space\Gt_and_github\Three> Git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../.vscode/
+        ../
+        ../../JS project_practice/
+        ../../JS/
+        ../../Lab_project/
+        ../../.vscode/
+        ../
+        ../../JS project_practice/
+        ../../JS/
+        ../../Lab_project/
+        ../../Notes_javascript.do        ../../.vscode/
+        ../
+        ../../JS project_practice/
+        ../../JS/
+        ../../Lab_project/
+        ../../Notes_javascript.do        ../../JS project_practice/
+        ../../JS/
+        ../../Lab_project/
+        ../../Notes_javascript.do        ../../JS project_practice/
+        ../../JS/
+        ../../Lab_project/
+        ../../Notes_javascript.do        ../../JS/
+        ../../Lab_project/
+        ../../Notes_javascript.docx      ../../Python_project/
+        ../../Numpy/
+        ../../Notes_javascript.docx  ../../Python_project/
+        ../../Numpy/
+        ../../Python/
+        ../../Python_project/
+        ../../Titanic-Dataset.csv
+        ../../localrepo/
+        ../../python.docx
+        ../../tatus
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS D:\Github_space\Gt_and_github\Three> git branch
+PS D:\Github_space\Gt_and_github\Three> git init
+Initialized empty Git repository in D:/Github_space/Gt_and_github/Three/.git/
+PS D:\Github_space\Gt_and_github\Three> git add one1.txt
+PS D:\Github_space\Gt_and_github\Three> git commit -m "add file one1"
+[master (root-commit) 12e7869] add file one1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 one1.txt
+PS D:\Github_space\Gt_and_github\Three> git log --oneline
+12e7869 (HEAD -> master) add file one1
+PS D:\Github_space\Gt_and_github\Three> git branch -M main
+PS D:\Github_space\Gt_and_github\Three> git remote -v
+PS D:\Github_space\Gt_and_github\Three> git remote add origin https://github.com/Arju22003/git_test.git
+PS D:\Github_space\Gt_and_github\Three> git remote -v
+origin  https://github.com/Arju22003/git_test.git (fetch)
+origin  https://github.com/Arju22003/git_test.git (push)
+PS D:\Github_space\Gt_and_github\Three> git push origin main             
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 243 bytes | 243.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Arju22003/git_test.git
+ * [new branch]      main -> main
+PS D:\Github_space\Gt_and_github\Three> git add one1.txt
+PS D:\Github_space\Gt_and_github\Three> git commit -m "add second line"
+[main 0c8a089] add second line
+ 1 file changed, 1 insertion(+)
+PS D:\Github_space\Gt_and_github\Three> git push
+fatal: The current branch main has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin main
+
+To have this happen automatically for branches without a tracking        
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+PS D:\Github_space\Gt_and_github\Three> git push -u origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 311 bytes | 311.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Arju22003/git_test.git
+   12e7869..0c8a089  main -> main
+branch 'main' set up to track 'origin/main'.
+PS D:\Github_space\Gt_and_github\Three> git add .
+PS D:\Github_space\Gt_and_github\Three> git commit -m "add for push"     
+[main 4b8b103] add for push
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+PS D:\Github_space\Gt_and_github\Three> git log --oneline
+4b8b103 (HEAD -> main) add for push
+0c8a089 (origin/main) add second line
+12e7869 add file one1
+PS D:\Github_space\Gt_and_github\Three> git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 318 bytes | 318.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Arju22003/git_test.git
+   0c8a089..4b8b103  main -> main
+PS D:\Github_space\Gt_and_github\Three> git log --oneline
+4b8b103 (HEAD -> main, origin/main) add for push
+0c8a089 add second line
+12e7869 add file one1
+PS D:\Github_space\Gt_and_github\Three> git add readme.md
+PS D:\Github_space\Gt_and_github\Three> git commit -m "add readme file"
+
+2/2), done.
+2/2), done.
+Writing objects: 100% (3/3), 312 bytes | 312.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Arju22003/git_test.git
+   4b8b103..1a05329  main -> main
+PS D:\Github_space\Gt_and_github\Three>
+
